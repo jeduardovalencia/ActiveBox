@@ -227,7 +227,7 @@ a{
     font-size: 13px;
 }
 
-/* ==================== SECTION 3 - TEAM ==================== */
+
 .div11{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -265,7 +265,7 @@ a{
     margin-top: 20px;
 }
 
-/* ==================== SECTION 4 - TESTIMONIAL ==================== */
+
 .section4{
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -303,7 +303,7 @@ a{
     padding-right: 280px;
 }
 
-/* ==================== SECTION 5 - DOWNLOAD ==================== */
+
 .section5{
     height: 320px;
 }
@@ -339,7 +339,7 @@ a{
     padding: 17px 90px;
 }
 
-/* ==================== SECTION 6 - CONTACT ==================== */
+
 .section6{
     background-color: #3a3e63;
     height: 270px;
@@ -394,7 +394,7 @@ a{
     transition: 0.3s;
 }
 
-/* ==================== FOOTER ==================== */
+
 .footer1{
     background-color: #313455;
     height: 100px;
@@ -414,7 +414,6 @@ a{
     color: white;
 }
 
-/* ==================== MEDIA QUERIES ==================== */
 
 @media (max-width: 1279px){
     .img16, .img20, .img24, .img28{
